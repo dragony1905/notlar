@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Notlar — Aklındakini yaz, yapılacakları bitir.">
+  <title>Notlar</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1A3F"/>
+      <stop offset="0.55" stop-color="#0B3358"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+      <feOffset dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.30"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="cardShadow" x="-30%" y="-40%" width="160%" height="190%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="10"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="glassStrong" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.90"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.60"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <clipPath id="noteClip"><rect x="700" y="74" width="290" height="196" rx="28"/></clipPath>
+    <clipPath id="listClip"><rect x="930" y="148" width="300" height="262" rx="28"/></clipPath>
+    <clipPath id="taskClip"><rect x="690" y="398" width="330" height="150" rx="28"/></clipPath>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="640" rx="44" fill="url(#bg)"/>
+
+  <!-- soft color blobs -->
+  <g filter="url(#blur)">
+    <circle cx="170" cy="120" r="200" fill="#2563EB" opacity="0.85"/>
+    <circle cx="520" cy="610" r="190" fill="#06B6D4" opacity="0.60"/>
+    <circle cx="1010" cy="110" r="210" fill="#6366F1" opacity="0.75"/>
+    <circle cx="1180" cy="560" r="170" fill="#38BDF8" opacity="0.60"/>
+    <circle cx="820" cy="330" r="130" fill="#22D3EE" opacity="0.30"/>
+  </g>
+
+  <!-- ===== left: text ===== -->
+  <!-- app icon tile -->
+  <g filter="url(#cardShadow)">
+    <rect x="96" y="104" width="112" height="112" rx="30" fill="url(#ocean)"/>
+  </g>
+  <path d="M126 104 H178 C195 104 208 117 208 134 V146 C170 136 130 142 96 152 V134 C96 117 109 104 126 104 Z" fill="#FFFFFF" opacity="0.18"/>
+  <rect x="96.75" y="104.75" width="110.5" height="110.5" rx="29.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <g transform="translate(152 160)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-25" y="-32" width="50" height="64" rx="11" stroke-width="6"/>
+    <path d="M-12 -16 H12" stroke-width="5" stroke-opacity="0.75"/>
+    <path d="M-12 4 L-4 12 L13 -6" stroke-width="6"/>
+  </g>
+
+  <text x="92" y="318" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#FFFFFF" letter-spacing="-1.5">Notlar</text>
+  <text x="94" y="372" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Aklındakini yaz, yapılacakları bitir.</text>
+  <text x="94" y="410" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#FFFFFF" fill-opacity="0.72">Not · liste · hatırlatmalı görev · cam tasarım</text>
+
+  <!-- feature chips -->
+  <g font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">
+    <rect x="94" y="446" width="174" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="181" y="473" text-anchor="middle">Kontrol listesi</text>
+    <rect x="280" y="446" width="146" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="353" y="473" text-anchor="middle">Hatırlatma</text>
+    <rect x="438" y="446" width="136" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="506" y="473" text-anchor="middle">Reklam yok</text>
+  </g>
+
+  <rect x="94" y="506" width="480" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="118" cy="527" r="6" fill="#67E8F9"/>
+  <text x="134" y="534" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Notes · Android · Türkçe / English</text>
+
+  <!-- ===== right: glass cards ===== -->
+
+  <!-- note card (tilted) -->
+  <g transform="rotate(-5 845 172)">
+    <g filter="url(#shadow)">
+      <rect x="700" y="74" width="290" height="196" rx="28" fill="url(#glass)"/>
+    </g>
+    <g clip-path="url(#noteClip)">
+      <path d="M700 74 H990 V140 C900 124 790 150 700 136 Z" fill="url(#sheen)" opacity="0.55"/>
+    </g>
+    <rect x="700.75" y="74.75" width="288.5" height="194.5" rx="27.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+    <circle cx="730" cy="110" r="7" fill="#FACC15"/>
+    <text x="746" y="117" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Fikirler</text>
+    <!-- pin -->
+    <g transform="translate(958 108) rotate(35)" fill="#FFFFFF">
+      <rect x="-7" y="-13" width="14" height="5" rx="2.5"/>
+      <path d="M-5 -9 H5 L7 3 H-7 Z"/>
+      <rect x="-1.25" y="3" width="2.5" height="10" rx="1.25"/>
+    </g>
+    <g font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#FFFFFF" fill-opacity="0.85">
+      <text x="726" y="152">Balkona küçük bir bitki rafı</text>
+      <text x="726" y="174">hafta sonu fiyatlara bak.</text>
+    </g>
+    <rect x="726" y="194" width="210" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.22"/>
+    <rect x="726" y="212" width="160" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.22"/>
+    <rect x="726" y="234" width="54" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.40" stroke-width="1"/>
+    <text x="753" y="250" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" fill-opacity="0.90">Not</text>
+  </g>
+
+  <!-- checklist card -->
+  <g filter="url(#shadow)">
+    <rect x="930" y="148" width="300" height="262" rx="28" fill="url(#glassStrong)"/>
+  </g>
+  <g clip-path="url(#listClip)">
+    <path d="M930 148 H1230 V214 C1140 198 1020 224 930 210 Z" fill="url(#sheen)" opacity="0.55"/>
+  </g>
+  <rect x="930.75" y="148.75" width="298.5" height="260.5" rx="27.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <circle cx="960" cy="184" r="7" fill="#4ADE80"/>
+  <text x="976" y="191" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Hafta sonu</text>
+  <rect x="1148" y="170" width="58" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="1177" y="189" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">3/5</text>
+  <rect x="956" y="210" width="250" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.20"/>
+  <rect x="956" y="210" width="150" height="6" rx="3" fill="url(#bar)"/>
+
+  <g font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500">
+    <!-- open items -->
+    <circle cx="966" cy="244" r="10" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2"/>
+    <text x="986" y="250" fill="#FFFFFF">Bitkileri sula</text>
+    <circle cx="966" cy="278" r="10" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2"/>
+    <text x="986" y="284" fill="#FFFFFF">Annemi ara</text>
+    <!-- done items (moved to bottom) -->
+    <circle cx="966" cy="312" r="10.5" fill="url(#ocean)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1"/>
+    <path d="M961 312 L965 316 L972 308" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="986" y="318" fill="#FFFFFF" fill-opacity="0.55">Çamaşırları as</text>
+    <rect x="986" y="312" width="109" height="1.6" fill="#FFFFFF" fill-opacity="0.55"/>
+    <circle cx="966" cy="346" r="10.5" fill="url(#ocean)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1"/>
+    <path d="M961 346 L965 350 L972 342" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="986" y="352" fill="#FFFFFF" fill-opacity="0.55">Market alışverişi</text>
+    <rect x="986" y="346" width="125" height="1.6" fill="#FFFFFF" fill-opacity="0.55"/>
+    <circle cx="966" cy="380" r="10.5" fill="url(#ocean)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1"/>
+    <path d="M961 380 L965 384 L972 376" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="986" y="386" fill="#FFFFFF" fill-opacity="0.55">Odayı topla</text>
+    <rect x="986" y="380" width="86" height="1.6" fill="#FFFFFF" fill-opacity="0.55"/>
+  </g>
+
+  <!-- task card -->
+  <g filter="url(#shadow)">
+    <rect x="690" y="398" width="330" height="150" rx="28" fill="url(#glassStrong)"/>
+  </g>
+  <g clip-path="url(#taskClip)">
+    <path d="M690 398 H1020 V450 C930 436 790 460 690 446 Z" fill="url(#sheen)" opacity="0.55"/>
+  </g>
+  <rect x="690.75" y="398.75" width="328.5" height="148.5" rx="27.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <circle cx="728" cy="438" r="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2.2"/>
+  <text x="752" y="445" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Diş hekimi randevusu</text>
+  <text x="752" y="470" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" fill-opacity="0.75">Kontrol ve temizlik</text>
+  <g filter="url(#cardShadow)">
+    <rect x="752" y="490" width="150" height="36" rx="18" fill="url(#ocean)"/>
+  </g>
+  <rect x="752.75" y="490.75" width="148.5" height="34.5" rx="17.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <g transform="translate(775 508)" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-8 4 C-6 2 -6 0 -6 -3 A6 6 0 0 1 6 -3 C6 0 6 2 8 4 Z"/>
+    <path d="M-2.5 7.5 A2.5 2.5 0 0 0 2.5 7.5"/>
+  </g>
+  <text x="792" y="514" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Yarın 09:00</text>
+  <rect x="938" y="492" width="58" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.40" stroke-width="1"/>
+  <text x="967" y="513" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" fill-opacity="0.90">Görev</text>
+
+  <!-- floating glass + button -->
+  <g filter="url(#cardShadow)">
+    <circle cx="1166" cy="520" r="38" fill="url(#ocean)"/>
+  </g>
+  <path d="M1132 510 A38 38 0 0 1 1200 510 C1180 500 1152 500 1132 510 Z" fill="#FFFFFF" opacity="0.22"/>
+  <circle cx="1166" cy="520" r="37.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M1166 504 V536 M1150 520 H1182" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
